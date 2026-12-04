@@ -1,0 +1,269 @@
+/* 上柚木りん制作所 公式サイト
+   配色: 濃紺〜墨色基調 + 生成り + 金のアクセント */
+
+:root {
+  --ink: #1c2430;          /* 墨色に近い濃紺 */
+  --ink-deep: #12181f;     /* ヘッダー背景 */
+  --paper: #f6f1e7;        /* 生成り */
+  --paper-soft: #efe8d8;
+  --gold: #b08d3e;         /* 金のアクセント */
+  --gold-soft: #c9ab63;
+  --text: #2a2f36;
+  --text-muted: #5c6570;
+  --line: #d8cfba;
+  --card-bg: #fbf8f1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho",
+    "YuMincho", "Noto Serif CJK JP", "Noto Serif JP", serif;
+  font-size: 16px;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- ヘッダー ---------- */
+
+.site-header {
+  background: linear-gradient(180deg, var(--ink-deep), var(--ink));
+  color: var(--paper);
+  padding: 56px 0 40px;
+  text-align: center;
+  border-bottom: 3px solid var(--gold);
+}
+
+.site-kicker {
+  margin: 0 0 12px;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.42em;
+  color: var(--gold-soft);
+}
+
+.site-title {
+  margin: 0;
+  font-size: 2.1rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.site-catch {
+  margin: 16px auto 0;
+  max-width: 32em;
+  font-size: 0.98rem;
+  color: #d9d2c0;
+}
+
+.site-nav {
+  margin-top: 28px;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 0.85rem;
+}
+
+.site-nav a {
+  color: var(--paper);
+  text-decoration: none;
+  margin: 0 10px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  border-bottom-color: var(--gold-soft);
+  color: var(--gold-soft);
+}
+
+/* ---------- セクション ---------- */
+
+.section {
+  padding: 44px 0 8px;
+}
+
+.section h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  margin: 0 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 56px;
+  height: 2px;
+  background: var(--gold);
+}
+
+.section p {
+  margin: 0 0 1em;
+}
+
+.dept-list {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 0.82rem;
+}
+
+.dept-list li {
+  border: 1px solid var(--line);
+  background: var(--card-bg);
+  color: var(--ink);
+  padding: 4px 14px;
+  border-radius: 999px;
+}
+
+/* ---------- 作品カード ---------- */
+
+.work-card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  padding: 20px 22px 14px;
+  margin: 0 0 18px;
+}
+
+.work-card h3 {
+  margin: 0 0 4px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.work-meta {
+  margin: 0 0 8px;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 0.8rem;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+
+.work-card p {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+.work-link {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 0.88rem;
+}
+
+a {
+  color: #6d5518;
+}
+
+a:hover,
+a:focus {
+  color: var(--gold);
+}
+
+/* ---------- リンク集 ---------- */
+
+.link-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 0.95rem;
+}
+
+.link-list li {
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.link-list a {
+  text-decoration: none;
+}
+
+.link-list a:hover,
+.link-list a:focus {
+  text-decoration: underline;
+}
+
+/* ---------- お問い合わせ ---------- */
+
+.contact-mail {
+  font-size: 1.05rem;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+}
+
+/* ---------- フッター ---------- */
+
+.site-footer {
+  margin-top: 56px;
+  background: var(--ink-deep);
+  color: #b9b2a0;
+  padding: 32px 0 40px;
+  font-size: 0.82rem;
+}
+
+.footer-note {
+  margin: 0 0 12px;
+  line-height: 1.8;
+}
+
+.footer-copy {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  letter-spacing: 0.08em;
+  color: var(--gold-soft);
+}
+
+/* ---------- レスポンシブ ---------- */
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 40px 0 30px;
+  }
+
+  .site-title {
+    font-size: 1.6rem;
+  }
+
+  .site-catch {
+    font-size: 0.9rem;
+  }
+
+  .site-nav a {
+    display: inline-block;
+    margin: 4px 8px;
+  }
+
+  .section {
+    padding: 34px 0 4px;
+  }
+
+  .work-card {
+    padding: 16px 16px 10px;
+  }
+}
